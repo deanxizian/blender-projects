@@ -1,0 +1,24 @@
+# 发布清单。新增项目文件时，逐项确认内容后放行。
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/models/
+!/models/home_digital_twin/
+!/models/home_digital_twin/v12/
+!/models/home_digital_twin/v12/README.md
+!/models/home_digital_twin/v12/Home_Digital_Twin_V12.blend
+!/models/desk_cable_cover/
+!/models/desk_cable_cover/v10_wider_seating_ledge/
+!/models/desk_cable_cover/v10_wider_seating_ledge/README.md
+!/models/desk_cable_cover/v10_wider_seating_ledge/Desk_Cable_Cover_Frame_V10.blend
+!/models/desk_cable_cover/v10_wider_seating_ledge/JLC_Print_V10.zip
+!/models/desk_cable_cover/v10_wider_seating_ledge/build_model.py
+!/models/desk_cable_cover/v10_wider_seating_ledge/parameters.json
+!/models/desk_cable_cover/v10_wider_seating_ledge/cad/
+!/models/desk_cable_cover/v10_wider_seating_ledge/cad/Desk_Cover_Assembly_V10.step
+!/models/tesla/
+!/models/tesla/model_y_juniper_quicksilver/
+!/models/tesla/model_y_juniper_quicksilver/README.md
+!/models/tesla/model_y_juniper_quicksilver/Tesla_Model_Y_Juniper_Long_Range_Quicksilver.blend
+!/models/tesla/model_y_juniper_quicksilver/export_glb.py

@@ -1,0 +1,7 @@
+* text=auto
+*.blend -filter -text -diff -merge
+*.zip -filter -text -diff -merge
+*.step -filter -text -diff -merge
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
