@@ -1,0 +1,123 @@
+{
+  "revision": "V10_WIDER_SEATING_LEDGE",
+  "design_date": "2026-10-25",
+  "units": "mm",
+  "confirmed_opening": [
+    430.0,
+    70.0,
+    115.0
+  ],
+  "confirmed_corner_shape": "rectangular, sharp or small-radius corners",
+  "confirmed_skirt_depth_mm": 8.0,
+  "confirmed_layout": "each grouped opening centered on its own lid: left USB at front, right AC at rear; no vents",
+  "outer_frame_mm": [
+    446.0,
+    86.0
+  ],
+  "flange_mm": 8.0,
+  "top_thickness_mm": 3.2,
+  "skirt_outer_mm": [
+    430.0,
+    70.0
+  ],
+  "skirt_corner_radius_mm": 6.0,
+  "skirt_wall_mm": 4.0,
+  "lid_recess_mm": [
+    422.0,
+    62.0
+  ],
+  "ledge_width_mm": 5.0,
+  "ledge_thickness_mm": 2.5,
+  "lid_outer_span_mm": 421.4,
+  "lid_width_mm": 61.4,
+  "lid_center_gap_mm": 0.0,
+  "lid_rib_mm": [
+    2.6,
+    3.0
+  ],
+  "vents_total": 0,
+  "groups": [
+    {
+      "id": "USB_L",
+      "side": "L",
+      "x_mm": -105.35,
+      "width_mm": 24.0,
+      "depth_mm": 9.0,
+      "type": "USB",
+      "count": 3,
+      "assumed_cable_od_mm": 5.0,
+      "cable_spacing_mm": 7.0,
+      "cable_y_mm": -26.2,
+      "edge": "front"
+    },
+    {
+      "id": "AC_R",
+      "side": "R",
+      "x_mm": 105.35,
+      "width_mm": 44.0,
+      "depth_mm": 18.0,
+      "type": "AC",
+      "count": 3,
+      "assumed_cable_od_mm": 10.0,
+      "cable_spacing_mm": 13.0,
+      "cable_y_mm": 21.7,
+      "edge": "rear"
+    }
+  ],
+  "physical_fit": "NOT_TESTED",
+  "vendor_upload_acceptance": "NOT_TESTED_FOR_V10",
+  "unknowns": [
+    "actual cable diameters and bend radii",
+    "plug and power-strip dimensions",
+    "actual printing distortion and fit",
+    "JLC Black residual print/cure/transport distortion and V10 manufacturer review",
+    "raw desktop opening dimensions; user-supplied 430 x 70 mm already contains their allowance"
+  ],
+  "center_joint": "flat butt joint at x=0; zero nominal gap; no overlap, tongue, groove, lip or center-edge bevel",
+  "edge_radii_mm": {
+    "ledge_free_top": 0.8,
+    "ledge_free_bottom": 0.5,
+    "ledge_relief_vertical": 1.0,
+    "frame_inner_top": 0.2,
+    "skirt_bottom": 0.5,
+    "lid_port_top": 0.2,
+    "lid_port_bottom": 0.8,
+    "lid_perimeter_top": 0.2
+  },
+  "material_selected": "JLC Black resin (user confirmed 2026-10-24)",
+  "vendor_feedback_previous_revision": "V06 frame: resin shrinkage and deformation risk for large hollow/irregular frame; vendor asked whether to accept risk. Screenshot supplied by user. No acceptance given by assistant.",
+  "center_brace": {
+    "center_x_mm": 0.0,
+    "width_mm": 12.0,
+    "depth_mm": 8.0,
+    "top_z_mm": 0.0,
+    "root_radius_mm": 3.0,
+    "top_edge_radius_mm": 0.8,
+    "bottom_edge_radius_mm": 0.5,
+    "continuous_with_frame": true,
+    "purpose": "Tie long rails at their midpoint and support the two lid ends; no quantified warp/strength guarantee",
+    "root_transition_at_y_mm": 26.0,
+    "root_reference": "R3 at the upper seating aperture corners, matching peripheral aperture corners; ledge inner boundary Y=26 mm. Lower wall-root profile unchanged."
+  },
+  "lid_rib_rounding_mm": {
+    "end_plan": 1.0,
+    "bottom_edge": 0.8,
+    "root_to_plate": 0.6
+  },
+  "nominal_assembly_clearances_mm": {
+    "lid_front_each": 0.3,
+    "lid_rear_each": 0.3,
+    "lid_outer_left_end": 0.3,
+    "lid_outer_right_end": 0.3,
+    "between_lids": 0.0,
+    "lid_rib_to_center_brace_min_at_root": 1.4,
+    "vertical_on_seating_plane": 0.0,
+    "extra_deduction_from_user_insertion_envelope_each_side": 0.0
+  },
+  "user_dimension_basis": "User clarified 430 x 70 mm already includes their fitting allowance; use it directly as insertion envelope, with no additional size deduction.",
+  "actual_raw_desktop_opening_mm": null,
+  "lid_outer_corner_radius_mm": 3.2,
+  "nominal_top_surface_gap_mm": 0.7,
+  "change_from_V09": "Peripheral seating ledge extends inward 5 mm instead of 3 mm; both cable-port regions retain a 1 mm ledge. Ledge thickness, lids, mating clearances, skirt and ports unchanged.",
+  "cable_ledge_width_mm": 1.0
+}
