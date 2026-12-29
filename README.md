@@ -2,6 +2,8 @@
 
 收录住宅数字孪生、桌面理线槽盖板和 Model Y 焕新版。下载后可以直接用 Blender 打开工程。住宅的窗景和装饰材质由程序生成。
 
+[在线游览住宅 V12](https://home-v12-tour.vercel.app/) · [操作与本地预览](tour/README.md)
+
 | 项目 | 当前工程 | 其他交付 |
 | --- | --- | --- |
 | 住宅数字孪生 V12 | [全屋 Blender 工程](models/home_digital_twin/v12/Home_Digital_Twin_V12.blend) | [全屋更新、门窗操作和材质说明](models/home_digital_twin/v12/README.md) |

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#262923">
+  <title>家 · 自由漫游</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%2323332d'/%3E%3Cpath d='M7 31V15L20 6l13 9v16H23V20h-6v11H7Z' fill='none' stroke='%23f2ecdc' stroke-width='2'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./tour.js"></script>
+  <link rel="stylesheet" crossorigin href="./style.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols">
+ <symbol id="i-home" viewBox="0 0 32 32"><path d="M3 26V11L16 3l13 8v15l-8 3V16l-10-5v14l10 4M3 26l8-1m10-9 8-5M11 11l10-5"/></symbol>
+ <symbol id="i-map" viewBox="0 0 24 24"><path d="M3 14V3h18v18H10v-7H3v7h3M10 3v6m5 2h6"/></symbol>
+ <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.3 9a2.72 2.72 0 1 1 4.1 2.36c-1.12.68-1.4 1.12-1.4 2.32m0 2.9v.08"/></symbol>
+ <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+ <symbol id="i-small" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/></symbol>
+ <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+ <symbol id="i-prev" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol>
+</svg>
+<main>
+  <canvas id="view" aria-label="住宅第一人称游览" tabindex="0"></canvas>
+  <div id="hud" hidden>
+    <div class="top">
+      <button id="locator" class="panel" title="房间导览 (M)" aria-haspopup="dialog" aria-label="房间导览">
+        <svg class="mapicon"><use href="#i-map"/></svg>
+        <span id="current" aria-live="polite">电梯间</span><span id="ordinal">01 / 17</span>
+        <svg class="down"><use href="#i-chevron"/></svg>
+      </button>
+      <div class="actions panel">
+        <button id="help" aria-label="操作说明" title="操作说明"><svg><use href="#i-help"/></svg></button>
+        <button id="fullscreen" aria-label="全屏" title="全屏 (F)"><svg><use href="#i-full"/></svg></button>
+      </div>
+    </div>
+    <div id="hint" class="panel"><span class="desktop">W A S D　移动　 ·　 鼠标拖动环视　 ·　 M　导览</span><span class="touch">左侧摇杆移动　 ·　 右侧滑动环视</span></div>
+    <div id="stick" class="touch" aria-label="移动摇杆"><b></b></div>
+    <div class="jump panel">
+      <button id="prev" title="上一站 (Q)" aria-label="上一站"><svg><use href="#i-prev"/></svg></button>
+      <button id="next" title="下一站 (E)"><span id="nextName">入户玄关</span><svg class="next"><use href="#i-prev"/></svg></button>
+    </div>
+    <div id="status" class="panel" hidden role="status"></div>
+  </div>
+</main>
+<div id="shade"></div>
+<section id="loader" role="status">
+  <svg><use href="#i-home"/></svg><strong>住宅漫游</strong><div class="track"><div id="bar"></div></div><span id="loadtext">正在准备电梯间</span>
+  <button id="retry" hidden>重新打开</button>
+</section>
+<dialog id="menu" aria-labelledby="heading">
+ <div class="inner">
+  <header><div><span id="overline">RESIDENCE　/　V12</span><h2 id="heading">房间导览</h2></div><button id="close" aria-label="关闭"><svg><use href="#i-x"/></svg></button></header>
+  <section id="guide">
+   <div class="drawing"><canvas id="plan" width="896" height="1088" aria-label="住宅平面图"></canvas></div>
+   <nav id="rooms" aria-label="选择空间"></nav>
+  </section>
+  <section id="how" hidden>
+   <div class="desktop">
+   <p><span>前后左右移动</span><strong>W A S D　或方向键</strong></p>
+   <p><span>环顾四周</span><strong>按住鼠标拖动</strong></p>
+   <p><span>连续转头</span><strong>双击进入，Esc 松开</strong></p>
+   <p><span>上一站 / 下一站</span><strong>Q　/　E</strong></p>
+   <p><span>房间导览 / 全屏</span><strong>M　/　F</strong></p>
+   </div>
+   <div class="touch">
+   <p><span>移动</span><strong>拖动左下摇杆</strong></p><p><span>环顾四周</span><strong>在空白处滑动</strong></p>
+   <p><span>切换房间</span><strong>点左上角的房间名</strong></p><p><span>按顺序游览</span><strong>点右下角的箭头</strong></p>
+   </div>
+   <button id="return">回到电梯间</button>
+  </section>
+ </div>
+</dialog>
+</body></html>
