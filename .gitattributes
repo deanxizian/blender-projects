@@ -5,3 +5,10 @@
 *.md text eol=lf
 *.py text eol=lf
 *.json text eol=lf
+/tour/site/scene/*.glb -filter -text -diff -merge
+/tour/site/scene/*.gz -filter -text -diff -merge
+/tour/site/scene/*.webp -filter -text -diff -merge
+/tour/site/scene/draco/*.wasm -filter -text -diff -merge
+/tour/site/** linguist-generated=true -text
+/tour/site/tour.js -diff
+/tour/site/scene/draco/draco_wasm_wrapper.js -diff
